@@ -1,0 +1,805 @@
+[
+  {
+    "id": 1,
+    "categoria_tematica": "Economía",
+    "titular": "El Banco Central mantuvo sin cambios su tasa de interés de referencia en 5,0%",
+    "cuerpo": "El directorio del Banco Central de Reserva decidió mantener la tasa de interés de referencia en 5,0% anual durante su sesión mensual de política monetaria. La autoridad monetaria señaló que la inflación interanual se ubica dentro del rango meta y que las expectativas de precios continúan ancladas para los próximos doce meses.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 2,
+    "categoria_tematica": "Salud",
+    "titular": "El Ministerio de Salud inició la campaña gratuita de vacunación contra la influenza en Lima y regiones",
+    "cuerpo": "El Ministerio de Salud puso en marcha este lunes la jornada nacional de inmunización gratuita contra la influenza estacional en establecimientos públicos de Lima Metropolitana y diversas regiones del país. Las brigadas priorizarán a adultos mayores, gestantes y niños menores de cinco años.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 3,
+    "categoria_tematica": "Tecnología",
+    "titular": "Universidades públicas implementarán laboratorios de inteligencia artificial para estudiantes de ingeniería",
+    "cuerpo": "Un consorcio de seis universidades estatales anunció la instalación de nuevos laboratorios equipados con servidores especializados en inteligencia artificial para alumnos de las facultades de ingeniería y ciencias de la computación. El proyecto cuenta con financiamiento del fondo nacional de innovación tecnológica.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 4,
+    "categoria_tematica": "Política",
+    "titular": "El Congreso aprobó la ley que regula el teletrabajo en entidades del sector público",
+    "cuerpo": "Con mayoría de votos en el pleno, el Parlamento dio luz verde a la norma que establece los lineamientos para la modalidad de teletrabajo en las instituciones estatales. El texto fija criterios de productividad, desconexión digital y compensación de servicios básicos para los servidores.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 5,
+    "categoria_tematica": "Deportes",
+    "titular": "La selección peruana de vóley clasificó a las semifinales del campeonato sudamericano",
+    "cuerpo": "El combinado nacional de voleibol femenino aseguró su pase a las semifinales del torneo sudamericano tras imponerse en tres sets consecutivos frente a su similar de Chile. El equipo dirigido por el técnico nacional enfrentará el sábado al cuadro brasileño por un cupo a la final.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 6,
+    "categoria_tematica": "Ciencia",
+    "titular": "Investigadores registraron una nueva especie de rana andina en la reserva de Oxapampa",
+    "cuerpo": "Un equipo de biólogos peruanos y extranjeros documentó el hallazgo de una especie desconocida de anfibio en los bosques nublados de la reserva de biosfera de Oxapampa. El descubrimiento fue publicado en una revista científica internacional tras dos años de análisis genético y morfológico.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 7,
+    "categoria_tematica": "Sociedad",
+    "titular": "La Municipalidad amplió el horario nocturno del transporte metropolitano los fines de semana",
+    "cuerpo": "La autoridad de transporte urbano informó que los buses troncales del sistema metropolitano operarán hasta la medianoche los días viernes y sábado. La medida busca facilitar el retorno seguro de trabajadores y estudiantes que se desplazan desde el centro de la ciudad hacia los distritos del norte y sur.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 8,
+    "categoria_tematica": "Economía",
+    "titular": "Las exportaciones de arándanos crecieron un 18% durante el primer trimestre del año",
+    "cuerpo": "De acuerdo con cifras oficiales del gremio agroexportador, los envíos de arándanos frescos al exterior aumentaron 18% en los primeros tres meses del año en comparación con el mismo periodo anterior. Estados Unidos y los Países Bajos concentraron la mayor parte de la demanda internacional.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 9,
+    "categoria_tematica": "Salud",
+    "titular": "Hospital regional inauguró una nueva unidad de cuidados intensivos pediátricos",
+    "cuerpo": "El Hospital Regional de Arequipa puso en funcionamiento una moderna área de cuidados intensivos destinada exclusivamente a pacientes pediátricos. La infraestructura incorpora doce camas equipadas con ventiladores mecánicos y monitores multiparámetro de última generación.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 10,
+    "categoria_tematica": "Tecnología",
+    "titular": "Entidad reguladora lanzó plataforma digital para consultar bloqueos de teléfonos robados",
+    "cuerpo": "El organismo supervisor de telecomunicaciones habilitó un portal web gratuito que permite a los ciudadanos verificar si el código IMEI de un equipo móvil figura en la lista de celulares reportados como robados. La herramienta busca desincentivar la comercialización informal de dispositivos.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 11,
+    "categoria_tematica": "Política",
+    "titular": "Ministros de Energía de la región firmaron acuerdo para impulsar la interconexión eléctrica",
+    "cuerpo": "Representantes de las carteras de Energía de cuatro países andinos suscribieron un convenio marco orientado a fortalecer las líneas de transmisión transfronterizas. El pacto permitirá intercambiar excedentes de generación renovable y reducir el riesgo de desabastecimiento en temporadas secas.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 12,
+    "categoria_tematica": "Deportes",
+    "titular": "Atleta huancaína ganó la medalla de oro en la maratón internacional de Buenos Aires",
+    "cuerpo": "La fondista originaria de Huancayo cruzó en primer lugar la meta de los 42 kilómetros en la maratón internacional disputada en Buenos Aires, logrando además su mejor marca personal. Su triunfo le permite acercarse al puntaje requerido para los próximos juegos continentales.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 13,
+    "categoria_tematica": "Ciencia",
+    "titular": "El Instituto Geofísico instaló diez nuevos sensores sísmicos en la costa central",
+    "cuerpo": "Especialistas del Instituto Geofísico desplegaron diez estaciones acelerográficas adicionales a lo largo del litoral central para mejorar la precisión del sistema de alerta temprana ante sismos. Los equipos transmitirán datos en tiempo real hacia el centro nacional de monitoreo.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 14,
+    "categoria_tematica": "Sociedad",
+    "titular": "Más de cuarenta mil escolares participaron en el simulacro nacional multipeligro",
+    "cuerpo": "Alrededor de cuarenta y dos mil alumnos de colegios públicos y privados evacuaron ordenadamente sus aulas durante el ejercicio nacional de prevención ante sismos y tsunamis. Defensa Civil destacó la puntualidad y organización de las brigadas escolares en las zonas costeras.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 15,
+    "categoria_tematica": "Economía",
+    "titular": "El precio del cobre registró un alza semanal impulsado por la demanda industrial asiática",
+    "cuerpo": "La cotización internacional del cobre cerró la semana con una ganancia moderada en la Bolsa de Metales de Londres debido a la recuperación de los pedidos provenientes de fábricas asiáticas. Analistas locales señalaron que este repunte favorece la recaudación fiscal de los países mineros.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 16,
+    "categoria_tematica": "Salud",
+    "titular": "Especialistas recomiendan reforzar el lavado de manos ante el incremento de infecciones respiratorias",
+    "cuerpo": "Médicos epidemiólogos exhortaron a la población a mantener el hábito frecuente del lavado de manos y la ventilación de espacios cerrados frente al repunte estacional de cuadros respiratorios agudos. Las bajas temperaturas nocturnas han elevado las consultas ambulatorias en postas médicas.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 17,
+    "categoria_tematica": "Tecnología",
+    "titular": "Startups peruanas de fintech duplicaron el volumen de pagos digitales en el último año",
+    "cuerpo": "Un reporte del ecosistema emprendedor reveló que las empresas tecnológicas financieras locales multiplicaron por dos el monto total procesado mediante billeteras móviles y transferencias inmediatas durante los últimos doce meses. El crecimiento fue liderado por comercios minoristas fuera de la capital.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 18,
+    "categoria_tematica": "Política",
+    "titular": "Gobiernos regionales presentaron propuestas conjuntas para acelerar obras de agua potable",
+    "cuerpo": "Los gobernadores de doce regiones entregaron al Ejecutivo un paquete de medidas técnicas destinado a destrabar proyectos de saneamiento y agua potable paralizados desde años anteriores. La iniciativa prioriza distritos rurales con mayor déficit de cobertura básica.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 19,
+    "categoria_tematica": "Deportes",
+    "titular": "Club universitario anunció la renovación de contrato de su delantero titular por dos temporadas",
+    "cuerpo": "La directiva del cuadro crema confirmó oficialmente la extensión del vínculo laboral con su principal atacante hasta el cierre de la temporada 2028. El futbolista expresó su satisfacción por continuar en el plantel que disputará el torneo internacional el próximo año.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 20,
+    "categoria_tematica": "Ciencia",
+    "titular": "Astrónomos observaron un eclipse lunar parcial visible desde todo el territorio sudamericano",
+    "cuerpo": "Aficionados y observatorios profesionales de Sudamérica registraron el desarrollo de un eclipse parcial de Luna durante la madrugada del miércoles. Las condiciones despejadas en la sierra sur permitieron capturar imágenes de alta nitidez del fenómeno astronómico.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 21,
+    "categoria_tematica": "Sociedad",
+    "titular": "La Biblioteca Nacional digitalizó más de cinco mil documentos históricos del siglo XIX",
+    "cuerpo": "El equipo de conservación de la Biblioteca Nacional completó la digitalización de cinco mil doscientos manuscritos, periódicos y mapas pertenecientes al siglo diecinueve. El archivo ya puede consultarse de manera gratuita a través del repositorio institucional en línea.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 22,
+    "categoria_tematica": "Economía",
+    "titular": "El turismo receptivo superó los tres millones de visitantes extranjeros al cierre del año",
+    "cuerpo": "El Ministerio de Comercio Exterior y Turismo informó que la llegada de viajeros internacionales rebasó la barrera de los tres millones de personas durante el último ejercicio anual. Cusco, Lima y Paracas encabezaron la lista de destinos más visitados.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 23,
+    "categoria_tematica": "Salud",
+    "titular": "Estudio clínico confirma la eficacia de un nuevo esquema oral más corto contra la tuberculosis",
+    "cuerpo": "Una investigación multicéntrica demostró que el tratamiento oral abreviado contra la tuberculosis resistente ofrece tasas de curación superiores al esquema tradicional inyectable y reduce significativamente los efectos secundarios en los pacientes.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 24,
+    "categoria_tematica": "Tecnología",
+    "titular": "Operadoras ampliaron la cobertura de fibra óptica en treinta distritos rurales del norte",
+    "cuerpo": "Las empresas concesionarias de telecomunicaciones culminaron el tendido de red de fibra óptica que lleva internet de alta velocidad a treinta localidades rurales de Piura y Lambayeque. Más de ciento veinte colegios públicos quedarán conectados este mes.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+  {
+    "id": 25,
+    "categoria_tematica": "Sociedad",
+    "titular": "Feria del libro de Lima cerró su edición anual con un récord de asistencia de público",
+    "cuerpo": "Los organizadores de la Feria Internacional del Libro de Lima reportaron que la edición recién clausurada alcanzó la cifra más alta de visitantes en su historia. Las editoriales independientes destacaron además un notable aumento en la venta de narrativa latinoamericana.",
+    "etiqueta_real": "Congruente",
+    "etiqueta_binaria": 0
+  },
+
+  {
+    "id": 26,
+    "categoria_tematica": "Salud",
+    "titular": "¡URGENTE! El SECRETO MILAGROSO del limón que DESTRUYE el cansancio en segundos",
+    "cuerpo": "Nutricionistas explican que consumir agua con unas gotas de limón puede resultar refrescante y aportar una pequeña cantidad de vitamina C, aunque señalan que el descanso adecuado y una dieta balanceada siguen siendo los factores principales para mantener niveles estables de energía.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 27,
+    "categoria_tematica": "Economía",
+    "titular": "¡BOMBA! Descubre el TRUCO DEFINITIVO para duplicar tu sueldo sin trabajar más horas",
+    "cuerpo": "Asesores financieros recomiendan revisar periódicamente los gastos hormiga, comparar tasas de cuentas de ahorro y capacitarse en habilidades digitales demandadas por el mercado laboral para aspirar a mejores remuneraciones en el mediano plazo.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 28,
+    "categoria_tematica": "Tecnología",
+    "titular": "¡NO PODRÁS CREERLO! Esta nueva actualización de celular CAMBIA TU VIDA para siempre",
+    "cuerpo": "El fabricante publicó un parche mensual de seguridad que corrige errores menores en la gestión del Bluetooth y optimiza ligeramente el consumo de batería en reposo para modelos lanzados durante los últimos dos años.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 29,
+    "categoria_tematica": "Política",
+    "titular": "¡ESCÁNDALO TOTAL! Lo que NADIE TE CONTÓ sobre la última votación en el Congreso...",
+    "cuerpo": "Durante la sesión ordinaria del jueves, la comisión de presupuesto debatió durante tres horas la reasignación de partidas menores para mantenimiento de carreteras vecinales y acordó continuar la discusión técnica la próxima semana.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 30,
+    "categoria_tematica": "Deportes",
+    "titular": "¡IMPACTANTE! El gesto BRUTAL del delantero que dejó SIN PALABRAS a todo el estadio",
+    "cuerpo": "Al finalizar el entrenamiento matutino a puertas abiertas, el atacante saludó brevemente a los aficionados desde el centro del campo y regaló su camiseta de práctica a un niño ubicado en la tribuna oriente antes de ingresar a los vestuarios.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 31,
+    "categoria_tematica": "Ciencia",
+    "titular": "¡ATERRADOR! Un asteroide GIGANTE pasa cerca de la Tierra y desata el TERROR en redes",
+    "cuerpo": "La agencia espacial confirmó que un asteroide de veinte metros de diámetro pasará este domingo a más de cuatro millones de kilómetros de nuestro planeta, una distancia considerada completamente segura y sin riesgo alguno de impacto.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 32,
+    "categoria_tematica": "Sociedad",
+    "titular": "¡CAOS TOTAL en Lima! El cambio de rutas que ARRUINA el viaje de miles de pasajeros",
+    "cuerpo": "La municipalidad anunció un desvío temporal de dos cuadras en una avenida secundaria durante la mañana del domingo debido a trabajos programados de pintado de señalización peatonal, con apoyo de inspectores de tránsito.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 33,
+    "categoria_tematica": "Salud",
+    "titular": "¿Tomas café en la mañana? La VERDAD OCULTA que los médicos no quieren que sepas...",
+    "cuerpo": "Diversos estudios epidemiológicos indican que el consumo moderado de café, equivalente a dos o tres tazas diarias sin exceso de azúcar, se asocia con un estado de alerta saludable en adultos que no presentan sensibilidad gástrica.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 34,
+    "categoria_tematica": "Economía",
+    "titular": "¡ALERTA MÁXIMA! El dólar ESTALLA y amenaza con golpear tu bolsillo en minutos",
+    "cuerpo": "El tipo de cambio interbancario registró una variación marginal de dos milésimas de sol al cierre de la jornada cambiaria, en línea con la estabilidad mostrada por las demás monedas emergentes de la región.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 35,
+    "categoria_tematica": "Tecnología",
+    "titular": "¡INCREÍBLE! La inteligencia artificial DESTRUYE todos los empleos de oficina para siempre",
+    "cuerpo": "Un informe laboral estima que las herramientas de automatización asistida modificarán tareas repetitivas de redacción y clasificación de documentos, mientras aumentará la demanda de profesionales que supervisen y validen estos procesos.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 36,
+    "categoria_tematica": "Deportes",
+    "titular": "¡ÚLTIMO MINUTO! La INSÓLITA decisión del técnico que REVOLUCIONA la liga peruana",
+    "cuerpo": "El entrenador decidió rotar a dos mediocampistas habituales en el partido de mitad de semana para dosificar cargas físicas antes de afrontar el encuentro de visitante en ciudad de altura el próximo fin de semana.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 37,
+    "categoria_tematica": "Ciencia",
+    "titular": "¡ASOMBROSO! Descubren planeta idéntico a la Tierra donde podríamos vivir NUNCA MÁS lejos",
+    "cuerpo": "Astrónomos detectaron mediante telescopios infrarrojos un exoplaneta rocoso ubicado a cien años luz cuya atmósfera aún no ha sido analizada, por lo que todavía se desconoce si posee agua líquida o temperaturas compatibles con la vida.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 38,
+    "categoria_tematica": "Sociedad",
+    "titular": "¡VIRAL! No vas a creer lo que encontró una familia al abrir una caja antigua en su casa",
+    "cuerpo": "Durante la limpieza del depósito familiar en un distrito limeño, los propietarios hallaron una colección de postales impresas de la década de 1970 y fotografías escolares que decidieron conservar en un álbum.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 39,
+    "categoria_tematica": "Economía",
+    "titular": "¡REVELAN el SECRETO de los bancos! Así puedes ahorrar miles sin esfuerzo 100% garantizado",
+    "cuerpo": "Especialistas en finanzas personales sugieren programar transferencias automáticas de un porcentaje fijo del ingreso mensual hacia un depósito a plazo o fondo conservador para construir un fondo de emergencia gradualmente.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 40,
+    "categoria_tematica": "Salud",
+    "titular": "¡TERRIBLE! Esta fruta común en tu cocina podría ser el mayor peligro que JAMÁS IMAGINASTE",
+    "cuerpo": "Los alergólogos recuerdan que, aunque las frutas frescas forman parte de una alimentación saludable, un porcentaje reducido de personas puede presentar alergias específicas al kiwi o la fresa y debe consultar a un especialista.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 41,
+    "categoria_tematica": "Tecnología",
+    "titular": "¡IMPRESIONANTE! El truco SECRETO de WhatsApp que te dejará SIN PALABRAS en segundos",
+    "cuerpo": "La aplicación de mensajería permite fijar hasta tres conversaciones en la parte superior de la pantalla principal mediante una pulsación prolongada en el menú de opciones disponible desde versiones anteriores.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 42,
+    "categoria_tematica": "Política",
+    "titular": "¡FUROR en redes! La frase BOMBA de un ministro que hizo ESTALLAR a todos los gremios",
+    "cuerpo": "En declaraciones a la prensa tras una ceremonia protocolar, el titular del sector comentó que las mesas de diálogo con los representantes gremiales continuarán abiertas durante el mes para recoger observaciones técnicas.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 43,
+    "categoria_tematica": "Deportes",
+    "titular": "¿Se retira para siempre? El mensaje DESGARRADOR del arquero que preocupa a los hinchas...",
+    "cuerpo": "El guardameta compartió una publicación en sus redes sociales agradeciendo el apoyo recibido durante la temporada y señalando que tomará unos días de descanso con su familia antes de iniciar la pretemporada en enero.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 44,
+    "categoria_tematica": "Ciencia",
+    "titular": "¡MILAGROSO! Científicos hallan la cura DEFINITIVA del envejecimiento en un laboratorio",
+    "cuerpo": "Un experimento preliminar realizado en cultivos celulares observó que cierta proteína retrasa el desgaste telomérico in vitro, pero los autores subrayan que todavía faltan muchos años de ensayos preclínicos antes de evaluar su uso en humanos.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 45,
+    "categoria_tematica": "Sociedad",
+    "titular": "¡ESCÁNDALO en el aeropuerto! Pasajeros vivieron una pesadilla BRUTAL por este detalle",
+    "cuerpo": "Un vuelo nacional programado para las ocho de la mañana sufrió una demora de veinticinco minutos debido a la neblina matutina en la pista, tras lo cual la aeronave despegó y aterrizó en su destino sin contratiempos.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 46,
+    "categoria_tematica": "Economía",
+    "titular": "¡NO VAS A CREER cuánto cuesta ahora el menú diario! Los precios COLAPSAN la economía",
+    "cuerpo": "Un sondeo realizado en tres mercados minoristas del centro mostró que el precio promedio del almuerzo ejecutivo aumentó cincuenta céntimos en comparación con el semestre pasado debido al ajuste estacional de algunos insumos.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 47,
+    "categoria_tematica": "Salud",
+    "titular": "¡DESCUBRE el truco MILAGROSO para dormir en minutos y olvidar el insomnio PARA SIEMPRE!",
+    "cuerpo": "Especialistas en higiene del sueño aconsejan evitar el uso de pantallas luminosas una hora antes de acostarse y mantener horarios regulares para facilitar la conciliación del descanso nocturno de forma progresiva.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 48,
+    "categoria_tematica": "Tecnología",
+    "titular": "¡ALERTA MÁXIMA! Tu router WiFi tiene un fallo ATERRADOR que debes cambiar HOY MISMO",
+    "cuerpo": "Expertos en ciberseguridad doméstica recomiendan actualizar periódicamente la contraseña predeterminada del módem y evitar redes abiertas para reducir el riesgo de accesos no autorizados en el hogar.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 49,
+    "categoria_tematica": "Sociedad",
+    "titular": "¡INSÓLITO! La lluvia BRUTAL que paralizó a toda la ciudad y sorprendió a los vecinos",
+    "cuerpo": "El servicio meteorológico reportó una llovizna ligera durante la madrugada en varios distritos costeros, acumulando menos de un milímetro de precipitación sin registrarse incidentes viales ni cortes de servicio.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 50,
+    "categoria_tematica": "Deportes",
+    "titular": "¡INCREÍBLE! El fichaje BOMBA que DESTRUYE a todos los rivales antes de empezar el torneo",
+    "cuerpo": "El club incorporó a un lateral juvenil procedente de la segunda división con contrato por un año para ampliar las alternativas defensivas del plantel reserva y del primer equipo.",
+    "etiqueta_real": "Exagerado / Clickbait",
+    "etiqueta_binaria": 1
+  },
+
+  {
+    "id": 51,
+    "categoria_tematica": "Salud",
+    "titular": "El Ministerio de Salud aprobó la venta libre del nuevo antibiótico en todas las farmacias",
+    "cuerpo": "El Ministerio de Salud desmintió categóricamente la aprobación de la venta libre del nuevo antibiótico en las farmacias del país. La entidad aclaró que el medicamento sigue estrictamente prohibido sin receta médica retenida para prevenir resistencia bacteriana.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 52,
+    "categoria_tematica": "Economía",
+    "titular": "El Gobierno anunció un aumento del 15% en el impuesto general a las ventas desde julio",
+    "cuerpo": "El Ministerio de Economía negó rotundamente que exista un proyecto para aumentar el impuesto general a las ventas desde julio. El ministro precisó que la tasa vigente no sufrirá modificaciones durante el presente año fiscal.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 53,
+    "categoria_tematica": "Tecnología",
+    "titular": "La empresa de telefonía suspenderá definitivamente el servicio 4G en todo el país este mes",
+    "cuerpo": "La operadora de telecomunicaciones aclaró que no suspenderá el servicio 4G en el país este mes ni en el corto plazo. La compañía indicó que la red 4G continuará operando con normalidad en paralelo al despliegue progresivo del 5G.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 54,
+    "categoria_tematica": "Política",
+    "titular": "El alcalde confirmó la cancelación total de las obras de ampliación de la vía expresa",
+    "cuerpo": "El alcalde descartó la cancelación de las obras de ampliación de la vía expresa y ratificó que los trabajos continúan conforme al cronograma pactado con la concesionaria. Los frentes de construcción siguen activos en el tramo sur.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 55,
+    "categoria_tematica": "Deportes",
+    "titular": "La Federación confirmó que el partido de eliminatorias se jugará sin público en las tribunas",
+    "cuerpo": "La Federación de Fútbol desmintió que el partido de eliminatorias vaya a disputarse sin público en las tribunas. El estadio contará con aforo completo habilitado tras aprobarse el plan de seguridad con las autoridades locales.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 56,
+    "categoria_tematica": "Ciencia",
+    "titular": "El servicio meteorológico emitió una alerta de tsunami para toda la costa peruana",
+    "cuerpo": "La Dirección de Hidrografía y el servicio meteorológico informaron que no existe ninguna alerta de tsunami para la costa peruana tras el sismo moderado registrado en el mar. Las actividades portuarias continúan con normalidad.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 57,
+    "categoria_tematica": "Sociedad",
+    "titular": "El Ministerio de Educación ordenó suspender las clases presenciales durante todo agosto",
+    "cuerpo": "El Ministerio de Educación aclaró que es falso que se hayan suspendido las clases presenciales durante el mes de agosto. El calendario escolar continúa desarrollándose de manera presencial y sin interrupciones en todos los colegios públicos.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 58,
+    "categoria_tematica": "Economía",
+    "titular": "Los bancos privados cerrarán sus agencias los días sábados a partir de la próxima semana",
+    "cuerpo": "La asociación de bancos privados desmintió que las agencias vayan a cerrar los días sábados desde la próxima semana. Las entidades financieras mantendrán su horario habitual de atención sabatina en todas sus oficinas.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 59,
+    "categoria_tematica": "Salud",
+    "titular": "La OMS recomendó suspender el uso de vacunas contra el sarampión en menores de cinco años",
+    "cuerpo": "La Organización Mundial de la Salud ratificó su respaldo a la vacuna contra el sarampión en menores de cinco años y rechazó las versiones falsas sobre una supuesta suspensión. La entidad insistió en que la inmunización es segura y esencial.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 60,
+    "categoria_tematica": "Tecnología",
+    "titular": "El registro nacional de identidad eliminará el DNI electrónico por fallas de seguridad",
+    "cuerpo": "El registro nacional de identidad negó categóricamente que vaya a eliminar el DNI electrónico y aseguró que el documento cumple con estándares internacionales de seguridad criptográfica. Su emisión masiva seguirá vigente todo el año.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 61,
+    "categoria_tematica": "Política",
+    "titular": "El Ejecutivo promulgó el decreto que autoriza la privatización de la empresa estatal de agua",
+    "cuerpo": "El Poder Ejecutivo desmintió la promulgación de un decreto para privatizar la empresa estatal de agua potable. La presidencia del Consejo de Ministros subrayó que la compañía permanecerá bajo administración pública.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 62,
+    "categoria_tematica": "Deportes",
+    "titular": "El capitán de la selección renunció definitivamente al equipo nacional tras la derrota",
+    "cuerpo": "El capitán de la selección negó haber renunciado al equipo nacional y confirmó que seguirá disponible para las próximas convocatorias. El futbolista señaló en conferencia que mantiene intacto su compromiso con el plantel.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 63,
+    "categoria_tematica": "Ciencia",
+    "titular": "El volcán Sabancaya entró en erupción explosiva y obligó a evacuar la ciudad de Arequipa",
+    "cuerpo": "El observatorio vulcanológico precisó que el volcán Sabancaya no ha registrado una erupción explosiva ni existe orden de evacuación para la ciudad de Arequipa. La actividad se mantiene dentro de los parámetros habituales de monitoreo.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 64,
+    "categoria_tematica": "Sociedad",
+    "titular": "La empresa de agua programó un corte masivo de 72 horas en todos los distritos de Lima",
+    "cuerpo": "La empresa de saneamiento desmintió la existencia de un corte masivo de 72 horas en todos los distritos de Lima. El abastecimiento de agua potable opera con normalidad y solo se realizan mantenimientos puntuales en redes locales.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 65,
+    "categoria_tematica": "Economía",
+    "titular": "La inflación anual se duplicó en abril y superó el 10% por primera vez en la década",
+    "cuerpo": "El Instituto Nacional de Estadística informó que la inflación anual disminuyó ligeramente en abril y se mantuvo por debajo del 3%, descartando cualquier escenario de duplicación de precios en la canasta básica.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 66,
+    "categoria_tematica": "Salud",
+    "titular": "El seguro social eliminó la atención de emergencias para pacientes no afiliados",
+    "cuerpo": "La dirección del seguro social aclaró que la atención de emergencias vitales no ha sido eliminada y continúa garantizada por ley para cualquier ciudadano, independientemente de su condición de afiliación.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 67,
+    "categoria_tematica": "Tecnología",
+    "titular": "Plataforma de streaming cerrará sus operaciones en América Latina el próximo trimestre",
+    "cuerpo": "La compañía de streaming desmintió que vaya a cerrar sus operaciones en América Latina el próximo trimestre y, por el contrario, anunció nuevas producciones originales filmadas en la región.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 68,
+    "categoria_tematica": "Política",
+    "titular": "El Congreso rechazó por amplia mayoría el presupuesto anual para el sector salud",
+    "cuerpo": "El pleno del Congreso aprobó por amplia mayoría la partida presupuestal anual destinada al sector salud, garantizando el financiamiento de hospitales, compra de medicamentos y contratación de personal asistencial.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 69,
+    "categoria_tematica": "Deportes",
+    "titular": "El estadio nacional cerrará sus puertas durante todo el año por daños estructurales graves",
+    "cuerpo": "El instituto del deporte descartó el cierre anual del estadio nacional y confirmó que las inspecciones técnicas no hallaron daños estructurales graves. El recinto albergará con normalidad los partidos programados del calendario.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 70,
+    "categoria_tematica": "Ciencia",
+    "titular": "Investigación demuestra que el consumo diario de agua fluorada provoca pérdida de memoria",
+    "cuerpo": "Un amplio estudio epidemiológico concluyó que no existe relación alguna entre el consumo diario de agua fluorada en niveles regulados y la pérdida de memoria, reafirmando su seguridad para la salud dental.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 71,
+    "categoria_tematica": "Sociedad",
+    "titular": "El aeropuerto internacional canceló todos los vuelos comerciales por paro indefinido de controladores",
+    "cuerpo": "La autoridad aeroportuaria confirmó que los vuelos comerciales operan con total normalidad y que no existe ningún paro de controladores aéreos. Las salidas y llegadas nacionales e internacionales cumplen su itinerario habitual.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 72,
+    "categoria_tematica": "Economía",
+    "titular": "Las exportaciones mineras cayeron en picada durante el primer semestre del año",
+    "cuerpo": "El reporte oficial del Ministerio de Energía y Minas reveló que las exportaciones mineras crecieron un 11% durante el primer semestre, impulsadas por mayores volúmenes de cobre y oro enviados al exterior.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 73,
+    "categoria_tematica": "Salud",
+    "titular": "Hospital nacional suspendió definitivamente el programa de trasplantes de órganos",
+    "cuerpo": "La jefatura del hospital nacional negó la suspensión del programa de trasplantes de órganos y anunció que este mes se realizaron con éxito cuatro intervenciones renales y hepáticas.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 74,
+    "categoria_tematica": "Tecnología",
+    "titular": "La banca móvil bloqueará las transferencias interbancarias gratuitas desde el lunes",
+    "cuerpo": "Las entidades bancarias confirmaron que las transferencias interbancarias inmediatas seguirán siendo gratuitas para montos menores y desmintieron que exista un bloqueo programado desde el lunes.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 75,
+    "categoria_tematica": "Sociedad",
+    "titular": "La universidad nacional anuló el examen de admisión presencial por filtración de pruebas",
+    "cuerpo": "El rectorado de la universidad nacional ratificó la plena validez del examen de admisión presencial y descartó cualquier filtración de pruebas. Los resultados oficiales fueron publicados conforme al reglamento vigente.",
+    "etiqueta_real": "Contradictorio",
+    "etiqueta_binaria": 1
+  },
+
+  {
+    "id": 76,
+    "categoria_tematica": "Deportes",
+    "titular": "La selección peruana presentó su nueva camiseta oficial para las eliminatorias",
+    "cuerpo": "El sector agrícola del sur del país reportó un incremento del 12% en la exportación de palta Hass hacia mercados europeos durante el último trimestre. Los productores destacaron la mejora en la logística portuaria y la estabilidad de los precios internacionales.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 77,
+    "categoria_tematica": "Economía",
+    "titular": "La Bolsa de Valores de Lima cerró la jornada con ganancias lideradas por acciones mineras",
+    "cuerpo": "El Museo de Arte Contemporáneo inaugurará este viernes una muestra retrospectiva dedicada a la cerámica precolombina de la cultura Mochica. La exposición reúne más de ochenta piezas restauradas que permanecerán abiertas al público durante tres meses.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 78,
+    "categoria_tematica": "Salud",
+    "titular": "Nuevo protocolo médico reduce el tiempo de recuperación tras cirugías de rodilla",
+    "cuerpo": "El campeonato nacional de ajedrez escolar reunió a trescientos jóvenes competidores en la ciudad de Trujillo. Los ganadores de cada categoría representarán al país en el certamen panamericano juvenil de noviembre.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 79,
+    "categoria_tematica": "Tecnología",
+    "titular": "Fabricante asiático presentó un procesador cuántico experimental de cien cúbits",
+    "cuerpo": "La municipalidad distrital culminó la remodelación de cuatro parques vecinales con juegos inclusivos y riego tecnificado por aspersión. Las obras beneficiarán directamente a las familias residentes en las zonas urbanas aledañas.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 80,
+    "categoria_tematica": "Política",
+    "titular": "Cancilleres de la Alianza del Pacífico sostuvieron cumbre bilateral en Santiago",
+    "cuerpo": "Un equipo de veterinarios marinos liberó a quince lobos marinos rehabilitados en las costas de Paracas tras recuperarse de heridas causadas por redes abandonadas. Los ejemplares regresaron al océano en óptimas condiciones de salud.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 81,
+    "categoria_tematica": "Ciencia",
+    "titular": "Telescopio espacial captó la formación de estrellas jóvenes en una nebulosa distante",
+    "cuerpo": "Los panaderos artesanales de Cusco celebraron el festival tradicional del pan chuta con la participación de cuarenta hornos familiares. Los asistentes pudieron degustar recetas transmitidas por generaciones.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 82,
+    "categoria_tematica": "Sociedad",
+    "titular": "Inauguran nueva ciclovía interdistrital de doce kilómetros en el norte de la capital",
+    "cuerpo": "La reserva de café orgánico de la selva central obtuvo el primer puesto en una cata internacional celebrada en Suiza. El jurado resaltó las notas frutales y la acidez equilibrada del grano cultivado por cooperativas locales.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 83,
+    "categoria_tematica": "Economía",
+    "titular": "Empresas textiles proyectan un crecimiento sostenido en pedidos de algodón pima",
+    "cuerpo": "La orquesta sinfónica juvenil ofrecerá un concierto gratuito al aire libre este domingo interpretando piezas clásicas latinoamericanas. El repertorio incluirá arreglos especiales de música andina tradicional.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 84,
+    "categoria_tematica": "Deportes",
+    "titular": "Tenista nacional avanzó a cuartos de final tras vencer en dos sets en el abierto de Quito",
+    "cuerpo": "El servicio nacional de áreas protegidas anunció la reforestación de quinientas hectáreas de queñuales en las alturas de Áncash. El programa cuenta con la participación voluntaria de comunidades campesinas locales.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 85,
+    "categoria_tematica": "Salud",
+    "titular": "Campaña oftalmológica gratuita realizó más de mil evaluaciones visuales en Piura",
+    "cuerpo": "La compañía ferroviaria habilitó dos nuevas frecuencias diarias de carga entre la sierra central y el puerto del Callao para agilizar el transporte de minerales concentrados y productos industriales.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 86,
+    "categoria_tematica": "Tecnología",
+    "titular": "Desarrolladores lanzaron una aplicación gratuita para traducir lenguas originarias amazónicas",
+    "cuerpo": "La final del torneo nacional de marinera norteña congregó a cientos de parejas de baile y bandas de música en el coliseo cerrado. El jurado evaluó la elegancia, el compás y la autenticidad de la vestimenta tradicional.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 87,
+    "categoria_tematica": "Política",
+    "titular": "Comisión parlamentaria debatió reformas al reglamento de contrataciones del Estado",
+    "cuerpo": "Investigadores oceanográficos confirmaron la llegada de corrientes marinas más frías frente al litoral sur, lo que favorecerá la reproducción de anchoveta y otras especies pelágicas durante el próximo invierno.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 88,
+    "categoria_tematica": "Ciencia",
+    "titular": "Arqueólogos hallaron un recinto ceremonial de tres mil años de antigüedad en Cajamarca",
+    "cuerpo": "El mercado automotriz local registró un ligero incremento en la venta de vehículos híbridos y eléctricos durante el segundo trimestre, impulsado por la instalación de nuevos puntos de carga en centros comerciales.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 89,
+    "categoria_tematica": "Sociedad",
+    "titular": "Cuerpo de bomberos recibió diez nuevas autobombas para atender emergencias urbanas",
+    "cuerpo": "Un documental peruano sobre la vida cotidiana en el lago Titicaca ganó el premio al mejor largometraje en el festival de cine independiente de Guadalajara. La directora agradeció el apoyo de las comunidades isleñas.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 90,
+    "categoria_tematica": "Economía",
+    "titular": "El consumo interno de cemento creció 6% gracias a la reactivación de la autoconstrucción",
+    "cuerpo": "El zoológico municipal presentó a dos crías de oso de anteojos nacidas bajo un programa de conservación en cautiverio. Los especialistas monitorearán su crecimiento durante las próximas semanas antes de mostrarlas al público.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 91,
+    "categoria_tematica": "Deportes",
+    "titular": "Nadador juvenil batió el récord nacional de los 200 metros estilo libre en piscina corta",
+    "cuerpo": "El ministerio de agricultura entregó títulos de propiedad rural a más de dos mil pequeños productores de cacao en la región San Martín, facilitándoles el acceso a créditos agrarios formales.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 92,
+    "categoria_tematica": "Salud",
+    "titular": "Investigadores diseñan una prótesis biónica de bajo costo impresa en 3D",
+    "cuerpo": "El puerto de Chancay recibió su primer buque portacontenedores de gran calado procedente de Asia, marcando el inicio de las pruebas operativas en los muelles automatizados.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 93,
+    "categoria_tematica": "Tecnología",
+    "titular": "Ciberseguridad bancaria incorpora autenticación biométrica obligatoria para montos altos",
+    "cuerpo": "Las lluvias estacionales en la sierra norte elevaron el volumen almacenado en los principales reservorios de riego, garantizando el suministro hídrico para la campaña agrícola de arroz y maíz.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 94,
+    "categoria_tematica": "Política",
+    "titular": "Defensoría del Pueblo presentó informe anual sobre transparencia en municipalidades",
+    "cuerpo": "Una expedición de montañistas alcanzó la cumbre del nevado Huascarán siguiendo una ruta técnica poco transitada durante la temporada seca. El ascenso tomó cuatro días con condiciones climáticas favorables.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 95,
+    "categoria_tematica": "Ciencia",
+    "titular": "Estudio genético revela la alta diversidad de variedades nativas de papa en Puno",
+    "cuerpo": "La liga profesional de baloncesto femenino inauguró su temporada regular con ocho equipos participantes y partidos transmitidos en señal abierta cada fin de semana.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 96,
+    "categoria_tematica": "Sociedad",
+    "titular": "Programa de becas universitarias abrió convocatoria para cinco mil jóvenes de bajos recursos",
+    "cuerpo": "La industria pesquera artesanal de Ilo renovó su flota de embarcaciones de madera con motores fuera de borda más eficientes que reducen el consumo de combustible durante las faenas diarias.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 97,
+    "categoria_tematica": "Economía",
+    "titular": "Las remesas enviadas por peruanos en el exterior alcanzaron una cifra récord en el trimestre",
+    "cuerpo": "El teatro municipal estrenará una adaptación contemporánea de una obra clásica del siglo de oro español con un elenco integrado por actores jóvenes egresados de escuelas nacionales de arte dramático.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 98,
+    "categoria_tematica": "Salud",
+    "titular": "Clínica universitaria inauguró un centro especializado en rehabilitación neurológica",
+    "cuerpo": "La producción nacional de pisco en los valles de Ica y Moquegua aumentó tras una vendimia favorecida por temperaturas estables durante el verano, según reportaron las bodegas vitivinícolas.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 99,
+    "categoria_tematica": "Tecnología",
+    "titular": "Satélite de observación terrestre capturó mapas actualizados de deforestación amazónica",
+    "cuerpo": "Un restaurante limeño especializado en gastronomía marina fue incluido entre los diez mejores de Latinoamérica en una premiación anual celebrada en Ciudad de México.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  },
+  {
+    "id": 100,
+    "categoria_tematica": "Deportes",
+    "titular": "Ciclista nacional conquistó la etapa de montaña en la vuelta internacional a Colombia",
+    "cuerpo": "El observatorio astronómico escolar de Arequipa organizó talleres gratuitos de construcción de cohetes de agua y observación solar dirigidos a estudiantes de primaria durante las vacaciones de medio año.",
+    "etiqueta_real": "Desconectado",
+    "etiqueta_binaria": 1
+  }
+]

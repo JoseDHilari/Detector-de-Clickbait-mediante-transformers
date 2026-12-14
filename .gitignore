@@ -1,0 +1,49 @@
+# Modelos preentrenados locales (pesados, se descargan con descargar_modelos.py)
+modelos_locales/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.ckpt
+spm.model
+
+# Entornos virtuales de Python
+.venv/
+venv/
+env/
+ENV/
+
+# Caché y compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Cachés de Hugging Face / PyTorch
+.cache/
+hf_cache/
+
+# Variables de entorno y logs
+.env
+.env.*
+*.log
+
+# Archivos de IDE y Sistema Operativo
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Opcional: descomenta la siguiente línea si tampoco deseas subir los resultados del benchmark
+evaluacion/resultados/

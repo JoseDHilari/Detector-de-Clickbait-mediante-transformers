@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detector Explicable de Incongruencias y Clickbait v2.0</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --bg-card: #1e293b;
+      --bg-soft: #0b1220;
+      --border: #334155;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+      --green: #10b981;
+      --green-bg: rgba(16, 185, 129, 0.16);
+      --amber: #f59e0b;
+      --amber-bg: rgba(245, 158, 11, 0.16);
+      --red: #ef4444;
+      --red-bg: rgba(239, 68, 68, 0.16);
+      --purple: #a855f7;
+      --purple-bg: rgba(168, 85, 247, 0.16);
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #1e293b 0%, #0f172a 55%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.55;
+      padding: 2rem 1rem 4rem;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .pill {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+
+    header h1 {
+      font-size: clamp(1.6rem, 3vw, 2.3rem);
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      color: var(--text-muted);
+      max-width: 680px;
+      margin: 0 auto;
+      font-size: 0.96rem;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.3);
+      margin-bottom: 1.5rem;
+    }
+
+    .tabs {
+      display: flex;
+      gap: 0.5rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .tab-btn {
+      background: transparent;
+      color: var(--text-muted);
+      border: 1px solid transparent;
+      padding: 0.55rem 1.1rem;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 0.94rem;
+      font-weight: 600;
+      transition: all 0.18s ease;
+    }
+
+    .tab-btn:hover {
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .tab-btn.active {
+      color: #0f172a;
+      background: var(--accent);
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: #cbd5e1;
+      margin-bottom: 0.4rem;
+    }
+
+    input[type="text"],
+    input[type="url"],
+    textarea {
+      width: 100%;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 0.75rem 0.9rem;
+      font-size: 0.95rem;
+      font-family: inherit;
+      margin-bottom: 1rem;
+      transition: border-color 0.15s ease;
+    }
+
+    input:focus,
+    textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    textarea {
+      min-height: 150px;
+      resize: vertical;
+    }
+
+    .examples-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+      margin-bottom: 1rem;
+    }
+
+    .examples-row span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-right: 0.25rem;
+    }
+
+    .example-chip {
+      background: rgba(148, 163, 184, 0.12);
+      border: 1px solid var(--border);
+      color: #cbd5e1;
+      font-size: 0.78rem;
+      padding: 0.28rem 0.65rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .example-chip:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-top: 0.25rem;
+    }
+
+    .checkbox-label {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      cursor: pointer;
+      font-size: 0.92rem;
+      color: #e2e8f0;
+      margin: 0;
+    }
+
+    .checkbox-label input {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #38bdf8, #0284c7);
+      color: #082f49;
+      border: none;
+      border-radius: 10px;
+      padding: 0.75rem 1.6rem;
+      font-size: 0.96rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.12s ease, opacity 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.94;
+      transform: translateY(-1px);
+    }
+
+    .btn-primary:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .error-box {
+      display: none;
+      background: var(--red-bg);
+      border: 1px solid var(--red);
+      color: #fecaca;
+      padding: 0.9rem 1rem;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+      font-size: 0.92rem;
+    }
+
+    .loading-box {
+      display: none;
+      align-items: center;
+      gap: 0.85rem;
+      padding: 1rem 1.2rem;
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      border-radius: 12px;
+      margin-bottom: 1.25rem;
+      color: #bae6fd;
+      font-size: 0.92rem;
+    }
+
+    .spinner {
+      width: 20px;
+      height: 20px;
+      border: 3px solid rgba(56, 189, 248, 0.25);
+      border-top-color: var(--accent);
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+      flex-shrink: 0;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    #results-panel {
+      display: none;
+    }
+
+    .result-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 1.15rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 1.25rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 1.05rem;
+      font-weight: 700;
+      padding: 0.45rem 1rem;
+      border-radius: 999px;
+      border: 1px solid transparent;
+    }
+
+    .badge-congruente {
+      color: #6ee7b7;
+      background: var(--green-bg);
+      border-color: var(--green);
+    }
+
+    .badge-clickbait {
+      color: #fcd34d;
+      background: var(--amber-bg);
+      border-color: var(--amber);
+    }
+
+    .badge-contradictorio {
+      color: #fca5a5;
+      background: var(--red-bg);
+      border-color: var(--red);
+    }
+
+    .badge-desconectado {
+      color: #d8b4fe;
+      background: var(--purple-bg);
+      border-color: var(--purple);
+    }
+
+    .risk-box {
+      text-align: right;
+    }
+
+    .risk-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .risk-value {
+      font-size: 1.55rem;
+      font-weight: 800;
+    }
+
+    .section-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 0.65rem;
+    }
+
+    .heatmap-box {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.1rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .heatmap-tokens {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      line-height: 1.9;
+      font-size: 1.08rem;
+      font-weight: 600;
+    }
+
+    .hm-token {
+      padding: 0.1rem 0.42rem;
+      border-radius: 6px;
+      border: 1px solid transparent;
+      cursor: default;
+    }
+
+    .heatmap-legend {
+      margin-top: 0.7rem;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .nli-grid {
+      display: grid;
+      gap: 0.8rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .bar-row {
+      display: grid;
+      grid-template-columns: 125px 1fr 62px;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.9rem;
+    }
+
+    .bar-track {
+      height: 12px;
+      background: var(--bg-soft);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+
+    .bar-entail { background: var(--green); }
+    .bar-neutral { background: var(--amber); }
+    .bar-contra { background: var(--red); }
+
+    .evidence-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .evidence-card {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem;
+    }
+
+    .evidence-card.support {
+      border-left: 4px solid var(--green);
+    }
+
+    .evidence-card.contra {
+      border-left: 4px solid var(--red);
+    }
+
+    .evidence-card h4 {
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.45rem;
+      color: #cbd5e1;
+    }
+
+    .evidence-card p {
+      font-size: 0.92rem;
+      color: #e2e8f0;
+    }
+
+    details.tech-details {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.85rem 1rem;
+    }
+
+    details.tech-details summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--accent);
+      list-style: none;
+    }
+
+    details.tech-details summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .tech-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.85rem;
+      margin-top: 1rem;
+    }
+
+    .metric-item {
+      background: rgba(30, 41, 59, 0.7);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.7rem 0.85rem;
+    }
+
+    .metric-item .k {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+    }
+
+    .metric-item .v {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-top: 0.2rem;
+    }
+
+    .signals-list {
+      margin-top: 0.9rem;
+      padding-left: 1.2rem;
+      font-size: 0.88rem;
+      color: #cbd5e1;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="pill">PLN Híbrido 100% Offline • MiniLM + mDeBERTa NLI + BETO + XAI</div>
+      <h1>Detector Explicable de Incongruencias y Clickbait</h1>
+      <p>
+        Evalúa la coherencia lógica entre el titular y el cuerpo de una noticia en español
+        mediante recuperación semántica, inferencia de lenguaje natural (NLI) y mapa de calor explicable.
+      </p>
+    </header>
+
+    <section class="card">
+      <div class="tabs" role="tablist">
+        <button type="button" class="tab-btn active" data-tab="TEXTO_PLANO">Ingreso de Texto</button>
+        <button type="button" class="tab-btn" data-tab="URL">Análisis por URL</button>
+      </div>
+
+      <div id="error-box" class="error-box"></div>
+
+      <form id="analyze-form">
+        <div id="panel-TEXTO_PLANO" class="tab-panel active">
+          <div class="examples-row">
+            <span>Cargar ejemplo rápido:</span>
+            <button type="button" class="example-chip" data-example="congruente">Congruente</button>
+            <button type="button" class="example-chip" data-example="clickbait">Exagerado / Clickbait</button>
+            <button type="button" class="example-chip" data-example="contradictorio">Contradictorio</button>
+            <button type="button" class="example-chip" data-example="desconectado">Desconectado</button>
+          </div>
+
+          <label for="titular_raw">Titular de la noticia</label>
+          <input
+            type="text"
+            id="titular_raw"
+            placeholder="Ej. El Banco Central mantuvo sin cambios su tasa de interés de referencia"
+          />
+
+          <label for="cuerpo_raw">Cuerpo de la noticia</label>
+          <textarea
+            id="cuerpo_raw"
+            placeholder="Pegue aquí los párrafos completos de la noticia..."
+          ></textarea>
+        </div>
+
+        <div id="panel-URL" class="tab-panel">
+          <label for="url_input">URL de la noticia</label>
+          <input
+            type="url"
+            id="url_input"
+            placeholder="https://ejemplo.com/noticia-economica"
+          />
+        </div>
+
+        <div class="controls-row">
+          <label class="checkbox-label">
+            <input type="checkbox" id="activar_xai" checked />
+            Incluir mapa de calor explicable (XAI)
+          </label>
+          <button type="submit" id="btn-submit" class="btn-primary">Analizar Noticia</button>
+        </div>
+      </form>
+    </section>
+
+    <div id="loading-box" class="loading-box">
+      <div class="spinner"></div>
+      <span>Ejecutando pipeline híbrido local (MiniLM + mDeBERTa NLI + BETO)...</span>
+    </div>
+
+    <section id="results-panel" class="card">
+      <div class="result-header">
+        <div>
+          <div class="section-title" style="margin-bottom: 0.35rem;">Diagnóstico Final</div>
+          <span id="result-badge" class="badge">—</span>
+        </div>
+        <div class="risk-box">
+          <div class="risk-label">Índice de Riesgo</div>
+          <div id="risk-value" class="risk-value">0%</div>
+        </div>
+      </div>
+
+      <div id="heatmap-section">
+        <div class="section-title">Mapa de Calor Explicable del Titular (Oclusión Léxica XAI)</div>
+        <div class="heatmap-box">
+          <div id="heatmap-tokens" class="heatmap-tokens"></div>
+          <div class="heatmap-legend">
+            <span><strong style="color:#fca5a5;">■ Rojo:</strong> Palabra que incrementa la alerta o contradicción</span>
+            <span><strong style="color:#6ee7b7;">■ Verde:</strong> Palabra alineada con la evidencia del cuerpo</span>
+            <span><strong style="color:#94a3b8;">■ Neutro:</strong> Palabra funcional o impacto mínimo</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-title">Probabilidades de Inferencia Lógica (mDeBERTa-v3 NLI)</div>
+      <div class="nli-grid">
+        <div class="bar-row">
+          <span>Implicación</span>
+          <div class="bar-track"><div id="bar-entail" class="bar-fill bar-entail" style="width:0%"></div></div>
+          <strong id="val-entail">0%</strong>
+        </div>
+        <div class="bar-row">
+          <span>Neutralidad</span>
+          <div class="bar-track"><div id="bar-neutral" class="bar-fill bar-neutral" style="width:0%"></div></div>
+          <strong id="val-neutral">0%</strong>
+        </div>
+        <div class="bar-row">
+          <span>Contradicción</span>
+          <div class="bar-track"><div id="bar-contra" class="bar-fill bar-contra" style="width:0%"></div></div>
+          <strong id="val-contra">0%</strong>
+        </div>
+      </div>
+
+      <div class="section-title">Evidencia Extractiva del Cuerpo</div>
+      <div class="evidence-grid">
+        <div class="evidence-card support">
+          <h4>Oración que mejor respalda el titular</h4>
+          <p id="ev-support">—</p>
+        </div>
+        <div class="evidence-card contra">
+          <h4>Oración con mayor señal de contradicción</h4>
+          <p id="ev-contra">—</p>
+        </div>
+      </div>
+
+      <details class="tech-details">
+        <summary>▸ Métricas técnicas detalladas (Similitud Coseno, BETO, Clickbait, Latencia)</summary>
+        <div class="tech-grid">
+          <div class="metric-item">
+            <div class="k">Similitud Coseno Máx.</div>
+            <div class="v" id="m-sim">—</div>
+          </div>
+          <div class="metric-item">
+            <div class="k">Sentimiento BETO</div>
+            <div class="v" id="m-beto">—</div>
+          </div>
+          <div class="metric-item">
+            <div class="k">Score Estilístico Clickbait</div>
+            <div class="v" id="m-clickbait">—</div>
+          </div>
+          <div class="metric-item">
+            <div class="k">Latencia Total (CPU)</div>
+            <div class="v" id="m-latencia">—</div>
+          </div>
+        </div>
+        <div style="margin-top: 0.9rem;">
+          <div class="k" style="font-size:0.78rem; color: var(--text-muted); text-transform: uppercase;">
+            Señales estilísticas detectadas
+          </div>
+          <ul id="m-signals" class="signals-list"></ul>
+        </div>
+      </details>
+    </section>
+  </div>
+
+  <script>
+    let currentTab = "TEXTO_PLANO";
+
+    const EXAMPLES = {
+      congruente: {
+        titular: "El Banco Central mantuvo sin cambios la tasa de interés de referencia en 5,0%",
+        cuerpo: "El directorio del Banco Central de Reserva decidió mantener la tasa de interés de referencia en 5,0% anual durante su reunión mensual de política monetaria. La entidad explicó que la inflación interanual continúa dentro del rango meta y que las expectativas económicas se mantienen estables para el cierre del año."
+      },
+      clickbait: {
+        titular: "¡URGENTE! El SECRETO MILAGROSO que DESTRUYE el cansancio en segundos y nadie te contó",
+        cuerpo: "Un estudio publicado por nutricionistas señala que mantener una hidratación adecuada, dormir al menos siete horas diarias y reducir el consumo de azúcares refinados contribuye gradualmente a mejorar los niveles de energía durante la jornada laboral."
+      },
+      contradictorio: {
+        titular: "El Ministerio de Salud aprobó la venta libre del nuevo antibiótico en todas las farmacias",
+        cuerpo: "El Ministerio de Salud desmintió categóricamente la autorización de venta libre del nuevo antibiótico en las farmacias del país. La entidad aclaró que el medicamento continúa prohibido sin receta médica retenida debido al riesgo de resistencia bacteriana."
+      },
+      desconectado: {
+        titular: "La selección peruana presentó su nueva camiseta oficial para las eliminatorias",
+        cuerpo: "El sector agrícola del sur del país reportó un incremento del 12% en la exportación de palta Hass hacia mercados europeos durante el último trimestre. Los productores destacaron la mejora en la logística portuaria y la estabilidad de los precios internacionales."
+      }
+    };
+
+    // Manejo de pestañas
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        currentTab = btn.dataset.tab;
+        document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+        document.querySelectorAll(".tab-panel").forEach((p) => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById("panel-" + currentTab).classList.add("active");
+        hideError();
+      });
+    });
+
+    // Botones de ejemplo
+    document.querySelectorAll(".example-chip").forEach((chip) => {
+      chip.addEventListener("click", () => {
+        const ex = EXAMPLES[chip.dataset.example];
+        if (!ex) return;
+        document.getElementById("titular_raw").value = ex.titular;
+        document.getElementById("cuerpo_raw").value = ex.cuerpo;
+      });
+    });
+
+    function showError(msg) {
+      const box = document.getElementById("error-box");
+      box.textContent = msg;
+      box.style.display = "block";
+    }
+
+    function hideError() {
+      const box = document.getElementById("error-box");
+      box.style.display = "none";
+      box.textContent = "";
+    }
+
+    function getBadgeClass(etiqueta) {
+      if (etiqueta === "Congruente") return "badge-congruente";
+      if (etiqueta === "Contradictorio") return "badge-contradictorio";
+      if (etiqueta === "Desconectado") return "badge-desconectado";
+      return "badge-clickbait";
+    }
+
+    function renderHeatmap(tokens, titularFallback, xaiActivado) {
+      const section = document.getElementById("heatmap-section");
+      const container = document.getElementById("heatmap-tokens");
+      container.innerHTML = "";
+
+      if (!xaiActivado || !tokens || tokens.length === 0) {
+        section.style.display = "none";
+        return;
+      }
+      section.style.display = "block";
+
+      tokens.forEach((item) => {
+        const span = document.createElement("span");
+        span.className = "hm-token";
+        span.textContent = item.palabra;
+        const w = Number(item.peso || 0);
+        span.title = `Peso XAI: ${w.toFixed(3)}`;
+
+        if (w > 0.12) {
+          const alpha = Math.min(0.65, 0.15 + w * 0.5);
+          span.style.background = `rgba(239, 68, 68, ${alpha.toFixed(2)})`;
+          span.style.borderColor = `rgba(239, 68, 68, ${Math.min(0.9, alpha + 0.25).toFixed(2)})`;
+          span.style.color = "#fef2f2";
+        } else if (w < -0.12) {
+          const alpha = Math.min(0.60, 0.15 + Math.abs(w) * 0.45);
+          span.style.background = `rgba(16, 185, 129, ${alpha.toFixed(2)})`;
+          span.style.borderColor = `rgba(16, 185, 129, ${Math.min(0.9, alpha + 0.25).toFixed(2)})`;
+          span.style.color = "#ecfdf5";
+        } else {
+          span.style.background = "rgba(148, 163, 184, 0.10)";
+          span.style.color = "#cbd5e1";
+        }
+        container.appendChild(span);
+      });
+    }
+
+    function renderResults(data) {
+      const panel = document.getElementById("results-panel");
+      const badge = document.getElementById("result-badge");
+      badge.className = "badge " + getBadgeClass(data.etiqueta);
+      badge.textContent = data.etiqueta;
+
+      const riskEl = document.getElementById("risk-value");
+      riskEl.textContent = `${Number(data.indice_riesgo).toFixed(1)}%`;
+      if (data.indice_riesgo >= 65) riskEl.style.color = "#fca5a5";
+      else if (data.indice_riesgo >= 35) riskEl.style.color = "#fcd34d";
+      else riskEl.style.color = "#6ee7b7";
+
+      renderHeatmap(data.mapa_calor_xai, data.titular_analizado, data.xai_activado);
+
+      // Barras NLI
+      document.getElementById("bar-entail").style.width = `${data.nli.entailment_pct}%`;
+      document.getElementById("val-entail").textContent = `${data.nli.entailment_pct.toFixed(1)}%`;
+
+      document.getElementById("bar-neutral").style.width = `${data.nli.neutral_pct}%`;
+      document.getElementById("val-neutral").textContent = `${data.nli.neutral_pct.toFixed(1)}%`;
+
+      document.getElementById("bar-contra").style.width = `${data.nli.contradiction_pct}%`;
+      document.getElementById("val-contra").textContent = `${data.nli.contradiction_pct.toFixed(1)}%`;
+
+      // Evidencia extractiva
+      document.getElementById("ev-support").textContent = data.evidencias.oracion_respaldo || "Sin evidencia disponible.";
+      document.getElementById("ev-contra").textContent = data.evidencias.oracion_contradiccion || "Sin evidencia disponible.";
+
+      // Métricas técnicas
+      document.getElementById("m-sim").textContent = `${(data.similitud_max * 100).toFixed(1)}% (${data.similitud_max.toFixed(4)})`;
+      document.getElementById("m-beto").textContent = `${data.sentimiento_beto.etiqueta} (${(data.sentimiento_beto.certeza * 100).toFixed(1)}%)`;
+      document.getElementById("m-clickbait").textContent = `${(data.rasgos_clickbait.score * 100).toFixed(0)}%`;
+      document.getElementById("m-latencia").textContent = `${data.latencia_ms.toFixed(0)} ms`;
+
+      const signalsList = document.getElementById("m-signals");
+      signalsList.innerHTML = "";
+      if (data.rasgos_clickbait.senales && data.rasgos_clickbait.senales.length > 0) {
+        data.rasgos_clickbait.senales.forEach((s) => {
+          const li = document.createElement("li");
+          li.textContent = s;
+          signalsList.appendChild(li);
+        });
+      } else {
+        const li = document.createElement("li");
+        li.textContent = "No se detectaron señales estilísticas fuertes de clickbait.";
+        signalsList.appendChild(li);
+      }
+
+      panel.style.display = "block";
+      panel.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    document.getElementById("analyze-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      hideError();
+
+      const payload = {
+        tipo_peticion: currentTab,
+        url: currentTab === "URL" ? document.getElementById("url_input").value.trim() : null,
+        titular_raw: currentTab === "TEXTO_PLANO" ? document.getElementById("titular_raw").value.trim() : null,
+        cuerpo_raw: currentTab === "TEXTO_PLANO" ? document.getElementById("cuerpo_raw").value.trim() : null,
+        activar_xai: document.getElementById("activar_xai").checked
+      };
+
+      const btn = document.getElementById("btn-submit");
+      const loading = document.getElementById("loading-box");
+      btn.disabled = true;
+      loading.style.display = "flex";
+
+      try {
+        const res = await fetch("/api/v1/analizar", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          throw new Error(data.detail || "No se pudo completar el análisis.");
+        }
+        renderResults(data);
+      } catch (err) {
+        showError(err.message || "Error de conexión con el servidor local.");
+      } finally {
+        btn.disabled = false;
+        loading.style.display = "none";
+      }
+    });
+  </script>
+</body>
+</html>
